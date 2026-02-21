@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toy World</title>
+
+  <style>
+    body{
+font-family: Arial;
+text-align:center;
+margin:0;
+padding:40px;
+
+/* background */
+
+background: linear-gradient(135deg,#ffd6ec,#ffeef8);
+}
+
+h1{
+color:#ff2e88;
+}
+
+/* grid */
+
+.toy-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.toy{
+background:white;
+padding:15px;
+border-radius:20px;
+width:150px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 10px rgba(0,0,0,0.15);
+}
+
+.toy:hover{
+transform:scale(1.1);
+}
+
+.toy img{
+width:100%;
+border-radius:15px;
+}
+
+/* result */
+
+.result{
+margin-top:40px;
+background:white;
+padding:20px;
+border-radius:20px;
+width:300px;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0 5px 10px rgba(0,0,0,0.15);
+}
+  </style>
+
+  
+</head>
+<body>
+  <link rel="stylesheet" href="style.css">
+
+
+
+
+<h1>🧸 Toy World</h1>
+<p>คลิกของเล่นเพื่อดูรายละเอียด</p>
+
+<div class="toy-container">
+
+<div class="toy" onclick="showToy('lego')">
+<img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b">
+<p>LEGO</p>
+</div>
+
+<div class="toy" onclick="showToy('teddy')">
+<img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c">
+<p>Teddy Bear</p>
+</div>
+
+<div class="toy" onclick="showToy('car')">
+<img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f">
+<p>Toy Car</p>
+</div>
+
+<div class="toy" onclick="showToy('robot')">
+<img src="https://images.unsplash.com/photo-1581093588401-12c7a9b65f3c">
+<p>Robot</p>
+</div>
+
+</div>
+
+<div class="result">
+
+<h2 id="toyName"></h2>
+<p id="toyDetail"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+  <script>
+    function showToy(toy){
+
+const name = document.getElementById("toyName")
+const detail = document.getElementById("toyDetail")
+
+if(toy === "lego"){
+
+name.innerHTML = "LEGO"
+detail.innerHTML = "ของเล่นตัวต่อฝึกสมองและจินตนาการ"
+
+}
+
+else if(toy === "teddy"){
+
+name.innerHTML = "Teddy Bear"
+detail.innerHTML = "ตุ๊กตาหมีนุ่มน่ากอด"
+
+}
+
+else if(toy === "car"){
+
+name.innerHTML = "Toy Car"
+detail.innerHTML = "รถของเล่นยอดนิยมของเด็กๆ"
+
+}
+
+else if(toy === "robot"){
+
+name.innerHTML = "Robot"
+detail.innerHTML = "หุ่นยนต์ของเล่นสุดล้ำ"
+
+}
+
+}
+  </script>
+</body>
+</html>
